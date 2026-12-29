@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HealthPredict Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 h-screen flex items-center justify-center">
+    <div class="max-w-md w-full bg-white p-10 rounded-xl shadow-lg border">
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-extrabold text-blue-900">⚕️ HealthPredict</h1>
+            <p class="text-gray-600 mt-2">Sign in to your account</p>
+            <p class="text-sm text-gray-500 mt-1">Demo: demo / demo123</p>
+        </div>
+        
+        {% if error %}
+        <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative mb-4">
+            <span class="block sm:inline font-bold">{{ error }}</span>
+        </div>
+        {% endif %}
+
+        <form method="POST" action="/login" class="space-y-6">
+            <div>
+                <label class="block text-sm font-semibold text-gray-700">Username</label>
+                <input type="text" name="username" required placeholder="Enter Username" class="mt-2 block w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 shadow-sm">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold text-gray-700">Password</label>
+                <input type="password" name="password" required class="mt-2 block w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 shadow-sm">
+            </div>
+            <button type="submit" class="w-full bg-blue-700 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-800 transition">Login</button>
+        </form>
+        
+        <div class="mt-6 text-center border-t pt-4">
+            <p class="text-gray-600">Don't have an account?</p>
+            <a href="/signup" class="text-blue-700 font-bold hover:underline mt-1 block">Create a New Account (Sign Up)</a>
+        </div>
+    </div>
+</body>
+</html>

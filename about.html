@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block header %}System Architecture & Details{% endblock %}
+
+{% block content %}
+<div class="bg-white p-8 rounded-xl shadow prose max-w-none">
+    <h2 class="text-2xl font-bold border-b pb-2">System Design</h2>
+    <p class="mt-4 text-gray-700">HealthPredict utilizes a 3-tier architecture:</p>
+    <ul class="list-disc ml-6 mt-2 text-gray-700 space-y-2">
+        <li><b>Frontend:</b> HTML5, Tailwind CSS, JavaScript (AJAX).</li>
+        <li><b>Backend:</b> Python Flask server handling API requests.</li>
+        <li><b>Logic Layer:</b> Scikit-Learn implementation of the Random Forest algorithm trained on transparent threshold rules (no trained model).</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold border-b pb-2 mt-8">Future Scope</h2>
+    <ul class="list-disc ml-6 mt-2 text-gray-700 space-y-2">
+        <li>Integration with IoT wearables for real-time data sync.</li>
+        <li>Database migration to PostgreSQL for robust data management.</li>
+        <li>Advanced deep learning for medical imaging.</li>
+    </ul>
+</div>
+{% endblock %}

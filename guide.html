@@ -1,0 +1,106 @@
+{% extends 'base.html' %}
+
+{% block header %}Complete Clinical Reference & Disease Dictionary{% endblock %}
+
+{% block content %}
+<div class="bg-white p-8 rounded-xl shadow-lg border">
+    <div class="mb-8 border-b pb-4">
+        <h2 class="text-3xl font-extrabold text-blue-900">HealthPredict Disease Database</h2>
+        <p class="text-gray-600 mt-2 text-lg">Comprehensive mapping of clinical features, symptoms, and required medical actions for common conditions (reference reading).</p>
+    </div>
+
+    <h3 class="text-2xl font-bold text-red-800 border-b-2 border-red-200 pb-2 mb-4 mt-8">🦠 Infectious & Tropical Diseases</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+            <h4 class="text-lg font-bold text-red-900">Malaria / Dengue Fever</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> High fever, chills, body ache, and notably low Blood Pressure (Hypotension).</p>
+            <p class="text-sm font-semibold text-red-700 mt-2">⚕️ Action: Doctor Required (Blood tests like NS1/Smear needed immediately).</p>
+        </div>
+        <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+            <h4 class="text-lg font-bold text-red-900">Typhoid</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Prolonged high fever, weakness, abdominal pain without severe BP drop.</p>
+            <p class="text-sm font-semibold text-red-700 mt-2">⚕️ Action: Doctor Required (Antibiotic course & Widal test).</p>
+        </div>
+        <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+            <h4 class="text-lg font-bold text-red-900">COVID-19 / Pneumonia</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Severe shortness of breath, chronic cough, high fever, low SpO2.</p>
+            <p class="text-sm font-semibold text-red-700 mt-2">🚨 Action: EMERGENCY (Immediate oxygen check and chest X-ray).</p>
+        </div>
+        <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+            <h4 class="text-lg font-bold text-red-900">Tuberculosis (TB)</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Chronic cough lasting >3 weeks, unexplained weight loss, night sweats.</p>
+            <p class="text-sm font-semibold text-red-700 mt-2">⚕️ Action: Doctor Required (DOTS treatment & Sputum test).</p>
+        </div>
+    </div>
+
+    <h3 class="text-2xl font-bold text-blue-800 border-b-2 border-blue-200 pb-2 mb-4 mt-10">🫀 Chronic & Metabolic Disorders</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+            <h4 class="text-lg font-bold text-blue-900">Diabetes Mellitus</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Fasting glucose > 125 mg/dL, high insulin, frequent urination. Worsened by high BMI.</p>
+            <p class="text-sm font-semibold text-blue-700 mt-2">⚕️ Action: Endocrinologist Consult (Insulin/Diet management).</p>
+        </div>
+        <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+            <h4 class="text-lg font-bold text-blue-900">Cardiovascular Disease / Heart Failure</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> High resting BP (> 140), high cholesterol (> 240), chest pain. Accelerated by smoking.</p>
+            <p class="text-sm font-semibold text-blue-700 mt-2">⚕️ Action: Cardiologist Required (ECG & Lipid control).</p>
+        </div>
+        <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+            <h4 class="text-lg font-bold text-blue-900">Chronic Kidney Disease (CKD)</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Serum Creatinine > 1.2 mg/dL, chronic high BP, fluid retention.</p>
+            <p class="text-sm font-semibold text-blue-700 mt-2">⚕️ Action: Nephrologist Consult (Strict low-sodium/protein diet).</p>
+        </div>
+        <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+            <h4 class="text-lg font-bold text-blue-900">Liver Disease / Hepatitis</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Jaundice, abdominal swelling, abnormal liver enzymes (SGPT/SGOT).</p>
+            <p class="text-sm font-semibold text-blue-700 mt-2">⚕️ Action: Hepatologist Consult (Liver function tests required).</p>
+        </div>
+    </div>
+
+    <h3 class="text-2xl font-bold text-green-800 border-b-2 border-green-200 pb-2 mb-4 mt-10">🫁 Respiratory & Common Illnesses</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+            <h4 class="text-lg font-bold text-green-900">Asthma / Bronchitis</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Cough, wheezing, mild chest tightness without severe vital drop.</p>
+            <p class="text-sm font-semibold text-green-700 mt-2">✅ Action: Home Care / Mild Consult (Inhalers & avoid allergens).</p>
+        </div>
+        <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+            <h4 class="text-lg font-bold text-green-900">Common Cold / Influenza (Flu)</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Mild fever, runny nose, body ache, normal BP and Glucose.</p>
+            <p class="text-sm font-semibold text-green-700 mt-2">✅ Action: Home Care (Rest, hydration, and over-the-counter meds).</p>
+        </div>
+    </div>
+
+    <h3 class="text-2xl font-bold text-purple-800 border-b-2 border-purple-200 pb-2 mb-4 mt-10">🧠 Mental Health & Neurological</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-purple-50 p-4 rounded-lg border border-purple-200">
+            <h4 class="text-lg font-bold text-purple-900">Depression / Anxiety Disorder</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Persistent sadness, high anxiety, fatigue, normal physical vitals.</p>
+            <p class="text-sm font-semibold text-purple-700 mt-2">⚕️ Action: Therapy / Psychiatry (Counseling and family support needed).</p>
+        </div>
+        <div class="bg-purple-50 p-4 rounded-lg border border-purple-200">
+            <h4 class="text-lg font-bold text-purple-900">Migraine</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Severe throbbing headache, nausea, sensitivity to light. BP is normal.</p>
+            <p class="text-sm font-semibold text-purple-700 mt-2">✅ Action: Home Care (Rest in a dark room, pain relievers).</p>
+        </div>
+        <div class="bg-purple-50 p-4 rounded-lg border border-purple-200">
+            <h4 class="text-lg font-bold text-purple-900">Parkinson’s / Alzheimer’s Disease</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Tremors, memory loss, cognitive decline, age > 60.</p>
+            <p class="text-sm font-semibold text-purple-700 mt-2">⚕️ Action: Neurologist Required (Long-term care and medication).</p>
+        </div>
+        <div class="bg-purple-50 p-4 rounded-lg border border-purple-200">
+            <h4 class="text-lg font-bold text-purple-900">Stroke Risk</h4>
+            <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Extreme headache, numbness, blurred vision, BP critically high (> 180).</p>
+            <p class="text-sm font-semibold text-purple-700 mt-2">🚨 Action: EMERGENCY (Call ambulance immediately).</p>
+        </div>
+    </div>
+
+    <h3 class="text-2xl font-bold text-gray-800 border-b-2 border-gray-300 pb-2 mb-4 mt-10">🔬 Oncology (Cancer Warnings)</h3>
+    <div class="bg-gray-50 p-4 rounded-lg border border-gray-300">
+        <h4 class="text-lg font-bold text-gray-900">Breast / Lung / Prostate Cancer Risk</h4>
+        <p class="text-sm text-gray-700 mt-1"><b>Features:</b> Unexplained drastic weight loss, chronic localized pain, unusual lumps, chronic cough (Lung).</p>
+        <p class="text-sm font-semibold text-gray-800 mt-2">⚕️ Action: Oncologist Screening Required (Biopsy, MRI, and specialized blood markers needed for confirmation).</p>
+    </div>
+
+</div>
+{% endblock %}
